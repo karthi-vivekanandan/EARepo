@@ -11,6 +11,7 @@ architecture review (see
 |---|---|
 | [`pattern-catalog.md`](pattern-catalog.md) | P1–P12: the archetype-to-pattern mapping with Azure and GCP reference targets |
 | [`ai-and-agentic-workloads.md`](ai-and-agentic-workloads.md) | Why AI/agentic workloads (P12) get a platform position rather than case-by-case approval |
+| [`implementation-guides/`](implementation-guides/README.md) | Development-team-facing how-to for every pattern: before/after, step-by-step code (Dockerfiles, Kubernetes, Terraform for Azure + GCP, pipeline gates), guardrail checklist, common pitfalls |
 
 ## What ships with a pattern
 
